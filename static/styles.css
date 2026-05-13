@@ -1,0 +1,282 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: #0d1117;
+  color: #c9d1d9;
+  min-height: 100vh;
+}
+
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 20px;
+}
+
+.editor-panel,
+.chat-panel,
+.project-list-card {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 16px;
+  padding: 24px;
+}
+
+.workspace-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.user-badge {
+  display: inline-flex;
+  padding: 8px 12px;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 999px;
+  color: #c9d1d9;
+  font-weight: 700;
+}
+
+.editor-meta {
+  margin: 16px 0;
+  color: #8b949e;
+}
+
+.chat-panel {
+  display: flex;
+  flex-direction: column;
+  height: 760px;
+}
+
+.chat-header h2 {
+  margin: 0 0 6px;
+}
+
+.chat-list {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  margin: 16px 0;
+  padding-right: 8px;
+  padding-left: 0;
+}
+
+.chat-message {
+  margin-bottom: 14px;
+  padding: 12px;
+  border-radius: 14px;
+  background: #0d1117;
+  border: 1px solid #30363d;
+}
+
+.chat-message.own {
+  border-color: #238636;
+}
+
+.chat-message .chat-username {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.chat-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 12px;
+}
+
+.chat-form input {
+  min-height: 48px;
+}
+
+.chat-form button {
+  min-width: 100px;
+}
+
+.project-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.project-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.project-list li:hover {
+  border-color: #58a6ff;
+  transform: translateX(2px);
+}
+
+.project-list li span {
+  font-weight: 700;
+  cursor: pointer;
+  flex: 1;
+}
+
+.delete-btn {
+  background: #da3633;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 12px;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  flex-shrink: 0;
+  margin-left: 12px;
+}
+
+.delete-btn:hover {
+  background: #b62324;
+}
+
+.admin-login-form {
+  margin-top: 20px;
+}
+
+.admin-login-form label {
+  margin-top: 12px;
+}
+
+.admin-project-item {
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+}
+
+.admin-project-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.admin-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.admin-actions button {
+  min-width: 76px;
+}
+
+.admin-card {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+@media (max-width: 980px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
+}
+
+h1 {
+  margin-bottom: 16px;
+  color: #58a6ff;
+}
+
+p {
+  line-height: 1.6;
+}
+
+.card {
+  background: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 16px;
+  padding: 24px;
+  margin-top: 24px;
+}
+
+label {
+  display: block;
+  margin-top: 16px;
+  font-weight: 600;
+}
+
+input,
+textarea {
+  width: 100%;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  padding: 12px;
+  margin-top: 8px;
+  background: #0d1117;
+  color: #c9d1d9;
+  font-size: 1rem;
+}
+
+textarea {
+  min-height: 520px;
+  font-family: Menlo, Monaco, "Courier New", monospace;
+  resize: vertical;
+}
+
+.CodeMirror {
+  min-height: 520px;
+  max-height: 600px;
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  overflow: auto;
+}
+
+.buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+button,
+a.secondary {
+  border: none;
+  border-radius: 999px;
+  padding: 12px 20px;
+  cursor: pointer;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+button {
+  background: #238636;
+  color: #ffffff;
+}
+
+a.secondary {
+  background: #1f6feb;
+  color: white;
+}
+
+.message {
+  margin-top: 16px;
+  min-height: 24px;
+}
+
+.message.error {
+  color: #f85149;
+}
+
+.small-note {
+  margin-top: 16px;
+  opacity: 0.8;
+}

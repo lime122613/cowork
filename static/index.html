@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>세화 coworking 파이썬 프로젝트💻</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <main>
+    <h1>세화 coworking 파이썬 프로젝트💻</h1>
+    <p>프로젝트 이름과 비밀번호를 입력하면 공동 작업 공간으로 이동합니다.</p>
+
+    <div class="card">
+      <label>사용자 이름</label>
+      <input id="username" type="text" placeholder="예: 김세화" />
+      <label>프로젝트 이름</label>
+      <input id="projectName" type="text" placeholder="예: 10반 1조" />
+      <label>비밀번호</label>
+      <input id="password" type="password" placeholder="비밀번호" />
+
+      <div class="buttons">
+        <button id="createBtn">프로젝트 생성</button>
+        <button id="joinBtn">프로젝트 입장</button>
+      </div>
+      <p id="message" class="message"></p>
+    </div>
+
+    <section class="card project-list-card">
+      <h2>현재 프로젝트</h2>
+      <p>프로젝트를 클릭하면 이름이 자동 입력됩니다.</p>
+      <ul id="projectList" class="project-list"></ul>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
